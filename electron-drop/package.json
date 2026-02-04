@@ -9,6 +9,6 @@
   },
   "author": "",
   "devDependencies": {
-    "electron": "^26.2.4"
+    "electron": "^40.1.0"
   }
 }
